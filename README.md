@@ -16,6 +16,8 @@ I work on people development and culture - designing learning programs and helpi
 
 🫘 [**doudou-pindou**](https://github.com/zlgan-spec/doudou-pindou) - DouDou: turn any image into a ready-to-make fuse bead (拼豆) pattern, right in the browser. [Try it online](https://zlgan-spec.github.io/doudou-pindou/)
 
+📚 [**reading-for-agent-managers**](https://github.com/zlgan-spec/reading-for-agent-managers) - 42 books for people who get work done with agents: who recommended each one, key notes, and what carries over from leading people to leading agents
+
 ---
 
 ## 🔭 What I'm building

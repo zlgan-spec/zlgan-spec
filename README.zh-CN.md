@@ -16,6 +16,8 @@
 
 🫘 [**doudou-pindou**](https://github.com/zlgan-spec/doudou-pindou) - DouDou 拼豆图纸：任意图片一键转成能直接拼的拼豆图纸，图片只在浏览器里处理。[在线使用](https://zlgan-spec.github.io/doudou-pindou/)
 
+📚 [**reading-for-agent-managers**](https://github.com/zlgan-spec/reading-for-agent-managers) - Agent 管理者的阅读书架：42 本书，谁推荐的、讲了什么、带人的方法哪些能搬到带 agent 上
+
 ---
 
 ## 🔭 正在做的事
