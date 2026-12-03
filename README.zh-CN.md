@@ -18,6 +18,8 @@
 
 📚 [**reading-for-agent-managers**](https://github.com/zlgan-spec/reading-for-agent-managers) - Agent 管理者的阅读书架：42 本书，谁推荐的、讲了什么、带人的方法哪些能搬到带 agent 上
 
+🎬 [**youtube-to-articles-hub**](https://github.com/zlgan-spec/youtube-to-articles-hub) - 视频太长不想看？把 YouTube 视频变成能跳读的文章，配图点一下就跳回视频对应位置，还能记录阅读进度。[在线阅读](https://zlgan-spec.github.io/youtube-to-articles-hub/)
+
 ---
 
 ## 🔭 正在做的事

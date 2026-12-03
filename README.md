@@ -18,6 +18,8 @@ I work on people development and culture - designing learning programs and helpi
 
 📚 [**reading-for-agent-managers**](https://github.com/zlgan-spec/reading-for-agent-managers) - 42 books for people who get work done with agents: who recommended each one, key notes, and what carries over from leading people to leading agents
 
+🎬 [**youtube-to-articles-hub**](https://github.com/zlgan-spec/youtube-to-articles-hub) - Too long to watch? Turn YouTube videos into articles you can skim, with screenshots that jump back to the video and reading progress. [Try it online](https://zlgan-spec.github.io/youtube-to-articles-hub/)
+
 ---
 
 ## 🔭 What I'm building
