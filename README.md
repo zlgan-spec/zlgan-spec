@@ -12,6 +12,8 @@ I work on people development and culture - designing learning programs and helpi
 
 🧰 [**tried-and-true-ai**](https://github.com/zlgan-spec/tried-and-true-ai) - AI resources I've actually used and found helpful, curated from a non-technical background. Updated regularly
 
+🗺️ [**drawing-diagrams**](https://github.com/zlgan-spec/drawing-diagrams) - An agent skill that turns a verified process into a compact explanatory diagram (editable SVG + PNG): read the sources, keep a ledger for every arrow, render, review the export yourself. It can draw its own workflow: [how it works](https://github.com/zlgan-spec/drawing-diagrams/blob/main/assets/how-it-works.en.png)
+
 📦 [**ai-website-cloner-template**](https://github.com/zlgan-spec/ai-website-cloner-template) - Clone any website with one command using AI coding agents
 
 🫘 [**doudou-pindou**](https://github.com/zlgan-spec/doudou-pindou) - DouDou: turn any image into a ready-to-make fuse bead (拼豆) pattern, right in the browser. [Try it online](https://zlgan-spec.github.io/doudou-pindou/)

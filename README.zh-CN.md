@@ -12,6 +12,8 @@
 
 🧰 [**tried-and-true-ai**](https://github.com/zlgan-spec/tried-and-true-ai) - 非技术背景亲测好用的 AI 资源清单，持续更新
 
+🗺️ [**drawing-diagrams**](https://github.com/zlgan-spec/drawing-diagrams/blob/main/README.zh-CN.md) - 一个 agent skill：把核实过的流程画成紧凑的解释性图（可编辑 SVG + PNG），先读来源、每条箭头记出处、渲染、自己把导出的图看一遍。它能画自己的流程：[怎么做](https://github.com/zlgan-spec/drawing-diagrams/blob/main/assets/how-it-works.zh.png)
+
 📦 [**ai-website-cloner-template**](https://github.com/zlgan-spec/ai-website-cloner-template) - 用一条命令 + AI coding agents 克隆任意网站
 
 🫘 [**doudou-pindou**](https://github.com/zlgan-spec/doudou-pindou) - DouDou 拼豆图纸：任意图片一键转成能直接拼的拼豆图纸，图片只在浏览器里处理。[在线使用](https://zlgan-spec.github.io/doudou-pindou/)
