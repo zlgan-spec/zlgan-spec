@@ -10,7 +10,7 @@ I work on people development and culture - designing learning programs and helpi
 
 ## ⭐ Projects
 
-🧰 [**tried-and-true-ai**](https://github.com/zlgan-spec/tried-and-true-ai) - AI resources I've actually used and found helpful, curated from a non-technical background. Updated regularly
+🧰 [**learning-ai-in-public**](https://github.com/zlgan-spec/learning-ai-in-public) - A commoner's guide to learning AI: resources a non-technical person has actually used, updated as I learn
 
 🗺️ [**drawing-diagrams**](https://github.com/zlgan-spec/drawing-diagrams) - An agent skill that turns a verified process into a compact explanatory diagram (editable SVG + PNG): read the sources, keep a ledger for every arrow, render, review the export yourself. It can draw its own workflow: [how it works](https://github.com/zlgan-spec/drawing-diagrams/blob/main/assets/how-it-works.en.png)
 

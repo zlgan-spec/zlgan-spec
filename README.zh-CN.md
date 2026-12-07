@@ -10,7 +10,7 @@
 
 ## ⭐ 项目
 
-🧰 [**tried-and-true-ai**](https://github.com/zlgan-spec/tried-and-true-ai) - 非技术背景亲测好用的 AI 资源清单，持续更新
+🧰 [**learning-ai-in-public**](https://github.com/zlgan-spec/learning-ai-in-public) - 普通人的 AI 学习指南：非技术背景亲测好用的资源，持续更新
 
 🗺️ [**drawing-diagrams**](https://github.com/zlgan-spec/drawing-diagrams/blob/main/README.zh-CN.md) - 一个 agent skill：把核实过的流程画成紧凑的解释性图（可编辑 SVG + PNG），先读来源、每条箭头记出处、渲染、自己把导出的图看一遍。它能画自己的流程：[怎么做](https://github.com/zlgan-spec/drawing-diagrams/blob/main/assets/how-it-works.zh.png)
 
